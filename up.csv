@@ -1,0 +1,9 @@
+student_id,age,study_hours_per_day,sleep_hours,phone_usage_hours,social_media_hours,youtube_hours,gaming_hours,exercise_minutes,assignments_completed,attendance_percentage
+#s101,21,6,7,5,2,2,1,40,85,90
+#s102,22,1,5,9,5,4,3,10,50,60
+#s103,20,7,8,4,1,1,0,60,95,97
+#s104,23,5,7,6,2,2,1,30,80,85
+#s102,22,1,5,9,5,4,3,10,50,60
+#s106,24,30,7,6,2,2,1,30,80,85
+,21,5,7,6,2,2,1,30,80,85
+#s108,21,,7,6,2,2,1,30,80,85
